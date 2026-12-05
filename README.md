@@ -4,7 +4,7 @@
 Linear Algebra Appl. 730 (2026) 297–312, doi:[10.1016/j.laa.2025.10.024](https://doi.org/10.1016/j.laa.2025.10.024),
 fail for every admissible parameter. The same family also improves the Nordhaus–Gaddum bound of Agarwal et al., arXiv:2607.15941.**
 
-Author: Nathan Orlando Gowda (Universitas Padjadjaran).
+Author: Nathan Orlando Gowda (Universitas Padjadjaran). Zenodo (all versions): [doi:10.5281/zenodo.24868755](https://doi.org/10.5281/zenodo.24868755); v1.0: doi:10.5281/zenodo.24868756.
 Note: [paper/gowda_spectral_gaps.pdf](paper/gowda_spectral_gaps.pdf).
 
 ## Results
