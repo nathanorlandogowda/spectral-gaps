@@ -1,0 +1,388 @@
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  pa
+Hint: Omit it from the simp argument list.
+  pb
+Hint: Omit it from the simp argument list.
+  pc
+Hint: Omit it from the simp argument list.
+  pd
+Hint: Omit it from the simp argument list.
+  eB
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  pa
+Hint: Omit it from the simp argument list.
+  pb
+Hint: Omit it from the simp argument list.
+  pc
+Hint: Omit it from the simp argument list.
+  pd
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eB
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eB
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eB
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eB
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eB
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  pa
+Hint: Omit it from the simp argument list.
+  pb
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  eB
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  pa
+Hint: Omit it from the simp argument list.
+  pb
+Hint: Omit it from the simp argument list.
+  pd
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  eB
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eB
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eB
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  WB
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  r
+Hint: Omit it from the simp argument list.
+  pK
+Hint: Omit it from the simp argument list.
+  dpK
+Hint: Omit it from the simp argument list.
+  eA
+Hint: Omit it from the simp argument list.
+  WA
+Hint: Omit it from the simp argument list.
+  tauA
+Hint: Omit it from the simp argument list.
+  tauB
+Hint: Omit it from the simp argument list.
+'C75.thmA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C75.thmB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C75.thmC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C75.block_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C75.block_Gbar' depends on axioms: [propext, Classical.choice, Quot.sound]
+done

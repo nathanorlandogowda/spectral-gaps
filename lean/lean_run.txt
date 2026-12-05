@@ -1,0 +1,1342 @@
+scratch/C75Spec.lean:69:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:69:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:69:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:69:27: warning: This simp argument is unused:
+  pa
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:69:31: warning: This simp argument is unused:
+  pb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:69:35: warning: This simp argument is unused:
+  pc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:69:39: warning: This simp argument is unused:
+  pd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:69:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:69:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:69:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:69:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:69:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:79:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:79:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:79:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:79:27: warning: This simp argument is unused:
+  pa
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:79:31: warning: This simp argument is unused:
+  pb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:79:35: warning: This simp argument is unused:
+  pc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:79:39: warning: This simp argument is unused:
+  pd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:79:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:79:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:79:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:79:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:79:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:88:16: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:88:20: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:88:45: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:88:49: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:88:53: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:88:57: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:88:63: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:93:13: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:93:20: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:93:41: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:93:49: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:93:53: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:93:57: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:93:63: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:99:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:99:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:99:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:99:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:99:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:109:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:109:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:109:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:109:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:109:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:109:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:120:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:120:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:120:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:120:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:120:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:120:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:130:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:130:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:130:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:130:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:130:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:130:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:140:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:140:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:140:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:140:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:140:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:150:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:150:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:150:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:150:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:150:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:150:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:150:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:161:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:161:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:161:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:161:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:161:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:161:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:171:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:171:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:171:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:171:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:171:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:181:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:181:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:181:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:181:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:181:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:181:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:192:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:192:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:192:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:192:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:192:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:192:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:202:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:202:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:202:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:202:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:202:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:202:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:202:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:213:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:213:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:213:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:213:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:213:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:213:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:213:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:224:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:224:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:224:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:224:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:224:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:224:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:234:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:234:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:234:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:234:27: warning: This simp argument is unused:
+  pa
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:234:31: warning: This simp argument is unused:
+  pb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:234:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:234:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:234:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:234:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:234:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:234:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:244:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:244:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:244:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:244:27: warning: This simp argument is unused:
+  pa
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:244:31: warning: This simp argument is unused:
+  pb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:244:39: warning: This simp argument is unused:
+  pd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:244:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:244:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:244:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:244:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:244:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:244:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:254:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:254:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:254:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:254:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:254:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:254:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:254:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:264:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:264:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:264:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:264:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:264:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:264:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:264:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:274:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:274:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:274:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:274:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:274:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:274:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:284:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:284:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:284:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:284:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:284:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:284:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:284:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:295:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:295:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:295:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:295:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:295:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:295:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:305:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:305:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:305:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:305:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:305:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:305:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:316:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:316:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:316:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:316:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:316:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:316:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:326:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:326:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:326:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:326:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:326:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:326:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Spec.lean:326:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+real	3m42.649s
+user	0m0.015s
+sys	0m0.016s
+exit 0

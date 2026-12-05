@@ -1,0 +1,376 @@
+\documentclass[preprint,12pt]{elsarticle}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{remark}[theorem]{Remark}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\spec}{\operatorname{spec}}
+\journal{Linear Algebra and its Applications}
+
+\begin{document}
+\begin{frontmatter}
+\title{Maximum spectral gaps of graphs: the conjectured values of $s_{1,j}$, $s_{i,0}$ and $s_{0,j}$ are not attained}
+\author{Nathan Orlando Gowda}
+\address{Universitas Padjadjaran, Bandung, Indonesia}
+%\ead{...}
+
+\begin{abstract}
+For fixed $i,j\ge 0$ let $s_{i,j}=\lim_{n\to\infty}\max_G(\lambda_{i+1}(G)-\lambda_{n-j}(G))/n$, the maximum over graphs on $n$ vertices.
+Brooks, Linz and Lu conjectured that $s_{1,j}=\frac{j+2}{2j+3}$ for $j\ge1$, that $s_{i,0}=\frac{i+1}{2i+1}$ for $i\ge1$, and that
+$s_{0,j}=\frac{(2j+5)+\sqrt{4j^2+16j+17}}{4(j+2)}$ for $j\ge1$. We show that all three values are strict lower bounds for every
+admissible parameter: $s_{1,j}>\frac{j+2}{2j+3}$ for every $j\ge1$, $s_{i,0}>\frac{i+1}{2i+1}$ for every $i\ge2$ (the case $i=1$ is already
+excluded by their result $s_{1,0}=1/\sqrt2$), and $s_{0,j}>\frac{(2j+5)+\sqrt{4j^2+16j+17}}{4(j+2)}$ for every $j\ge1$. The first two
+results come from one explicit five-class family of weighted looped graphs and its complement; the proofs reduce to sign conditions on
+polynomials whose coefficients all have one sign, and these conditions have been checked in the Lean~4 proof assistant. The same
+family shows that the Nordhaus--Gaddum quantity $\alpha_{2,j+2}=\lim\max(\lambda_2(G)+\lambda_{j+2}(\overline G))/n$ of Agarwal et al.\
+exceeds $\frac{j+2}{2j+3}$ for every $j\ge1$. We give certified lower bounds for sixteen parameters, and we conjecture that
+$s_{1,1}=s_{2,0}=\alpha_{2,3}=0.6107681352\ldots$, the largest real root of $624x^6+1424x^5+892x^4-1056x^3-473x^2+176x+32$, and that
+$s_{0,1}=1.0926142273\ldots$, the largest root of $432x^3-540x^2+45x+32$.
+\end{abstract}
+\begin{keyword}
+adjacency eigenvalues \sep spectral gap \sep spread \sep graph blow-up \sep Nordhaus--Gaddum \sep computer-assisted proof
+\MSC[2020] 05C50 \sep 15A18 \sep 15A42
+\end{keyword}
+\end{frontmatter}
+
+\section{Introduction}
+For a graph $G$ on $n$ vertices with adjacency eigenvalues $\lambda_1(G)\ge\dots\ge\lambda_n(G)$, the \emph{spread}
+$\lambda_1-\lambda_n$ has a long history; Breen, Riasanovsky, Tait and Urschel determined the graphs of maximum spread for large $n$
+\cite{BRTU}. Brooks, Linz and Lu \cite{BLL} introduced the generalisation
+\[
+s_{i,j}=\lim_{n\to\infty}\frac1n\max_{|V(G)|=n}\bigl(\lambda_{i+1}(G)-\lambda_{n-j}(G)\bigr),\qquad i,j\ge0,
+\]
+proved the general upper bound $s_{i,j}\le\frac12\sqrt{\frac{i+j+1}{i(j+1)}}$ for $i\ge1$ \cite[Theorem~1]{BLL}, determined several
+values (for instance $s_{1,0}=1/\sqrt2$ \cite[Theorem~4]{BLL}), and posed three conjectures:
+\begin{align}
+s_{1,j}&=\frac{j+2}{2j+3}\quad(j\ge1),&&\text{\cite[Conjecture~1]{BLL}},\label{eq:c1}\\
+s_{i,0}&=\frac{i+1}{2i+1}\quad(i\ge1),&&\text{\cite[Conjecture~2]{BLL}},\label{eq:c2}\\
+s_{0,j}&=\frac{(2j+5)+\sqrt{4j^2+16j+17}}{4(j+2)}\quad(j\ge1),&&\text{\cite[Conjecture~3]{BLL}}.\label{eq:c3}
+\end{align}
+The conjectured extremal graphs are blow-ups of $K_{j+2}\cup K^*_{j+1}$, of $K^*_{(i+1),i}$ and of $K_{2j+4}^{(j+2)*}$,
+respectively.
+Each right-hand side is the value of an explicit construction, so each is a lower bound; the conjectures assert that these
+constructions are optimal. In a follow-up paper on Nordhaus--Gaddum inequalities, Agarwal et al.\ \cite{AAL} studied
+$\alpha_{i,j}=\lim_n\frac1n\max_G(\lambda_i(G)+\lambda_j(\overline G))$, showed $s_{i-1,j-1}\le\alpha_{i,j}\le s_{i-1,j-2}$
+\cite[Lemma~15]{AAL}, and tabulated the best known bounds for $s_{i,j}$ and $\alpha_{i,j}$ \cite[Tables~1 and~4]{AAL}; those tables
+still list the values \eqref{eq:c1}--\eqref{eq:c3} as the best known lower bounds.
+
+\paragraph{Results} We show that none of the three conjectured values is attained, for any admissible parameter.
+\begin{theorem}\label{thm:main}
+\begin{enumerate}
+\item[(a)] $s_{1,j}>\frac{j+2}{2j+3}$ for every integer $j\ge1$.
+\item[(b)] $s_{i,0}>\frac{i+1}{2i+1}$ for every integer $i\ge2$. (For $i=1$, \eqref{eq:c2} reads $s_{1,0}=2/3$, which is already
+contradicted by $s_{1,0}=1/\sqrt2$ \cite[Theorem~4]{BLL}.)
+\item[(c)] $s_{0,j}\ge\frac{4j+8}{4j+7}>\frac{(2j+5)+\sqrt{4j^2+16j+17}}{4(j+2)}$ for every integer $j\ge1$, and
+$s_{0,1}\ge 1.0926142273\ldots$, the largest root of $432x^3-540x^2+45x+32$.
+\item[(d)] $\alpha_{2,j+2}>\frac{j+2}{2j+3}$ for every integer $j\ge1$.
+\end{enumerate}
+\end{theorem}
+The bound $s_{0,j}\ge\frac{4j+8}{4j+7}$ in (c) is short and is in fact implied by \cite[Proposition~5 and Lemma~15]{AAL}, a
+consequence not stated there; we include it for completeness. Parts (a), (b), (d) and the bound for $s_{0,1}$ are new. Parts (a), (b) and (d) use a single
+five-class family $G_j$ (Section~\ref{sec:family}); the gain over the conjectured value is small and decays like $j^{-3}$
+(about $\frac{5}{16j^3}$ numerically, Section~\ref{sec:numerics}), which explains why it is invisible in searches over small
+unweighted graphs. Section~\ref{sec:numerics} gives certified lower bounds for sixteen parameters, several of which improve the
+tables of \cite{AAL}, and states conjectures for the exact values of $s_{1,1}$, $s_{2,0}$, $\alpha_{2,3}$ and $s_{0,1}$, and a
+duality $s_{i,j}=s_{j+1,i-1}$ suggested by complementation.
+
+\section{Weighted looped graphs}\label{sec:prelim}
+A \emph{looped graph} on vertex set $[k]$ is a symmetric $0/1$ matrix $M$ (diagonal entries allowed). For a weight vector
+$w\in\mathbb R_{>0}^k$ put $B(M,w)=M\operatorname{diag}(w)$; it is similar to the symmetric matrix
+$D^{1/2}MD^{1/2}$ with $D=\operatorname{diag}(w)$, so its eigenvalues are real; we write them
+$\mu_1\ge\dots\ge\mu_k$. For positive integers $q_1,\dots,q_k$ the \emph{blow-up} $M[q]$ replaces vertex $v$ by $q_v$ vertices,
+each pair of parts $u,v$ with $M_{uv}=1$ by a complete bipartite graph, and each looped vertex by a clique with all loops.
+\begin{lemma}\label{lem:blowup}
+The spectrum of $M[q]$ (with $n=\sum q_v$ vertices) is the spectrum of $B(M,q)$ together with $n-k$ zeros.
+\end{lemma}
+\begin{proof}
+With $R$ the $n\times k$ part-indicator matrix, $A(M[q])=RMR^{\top}$ and $R^\top R=\operatorname{diag}(q)$, so
+$t^k\det(tI_n-RMR^\top)=t^n\det(tI_k-MR^\top R)$.
+\end{proof}
+\begin{lemma}\label{lem:lower}
+Let $M$ be a looped graph on $[k]$ and $w\in\mathbb Q_{>0}^k$ with $W=\sum_v w_v$.
+\begin{enumerate}
+\item[(i)] If $B(M,w)$ has at least $i+1$ eigenvalues $\ge T_1$ and at least $j+1$ eigenvalues $\le T_2$, then
+$s_{i,j}\ge(T_1-T_2)/W$.
+\item[(ii)] If $B(M,w)$ has at least $i$ eigenvalues $\ge T_1$ and $B(J-M,w)$ has at least $j$ eigenvalues $\ge T_2$, then
+$\alpha_{i,j}\ge(T_1+T_2)/W$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Choose $N\in\mathbb N$ with $Nw\in\mathbb Z^k$ and let $q=tNw$ for $t=1,2,\dots$; then $n=tNW$ and $B(M,q)=tN\,B(M,w)$. By
+Lemma~\ref{lem:blowup} the spectrum of the looped graph $M[q]$ consists of $tN$ times the spectrum of $B(M,w)$ together with zeros.
+Adding eigenvalues can only increase the number of eigenvalues $\ge tNT_1$ and the number $\le tNT_2$, so
+$\lambda_{i+1}(M[q])\ge tNT_1$ and $\lambda_{n-j}(M[q])\le tNT_2$, i.e.\ $\lambda_{i+1}-\lambda_{n-j}\ge n(T_1-T_2)/W$. Deleting
+the loops changes every eigenvalue by at most $1$ \cite[Lemma~2]{BLL}, so the simple graphs underlying $M[q]$ give
+$s_{i,j}\ge(T_1-T_2)/W$ (the limit defining $s_{i,j}$ exists \cite[Lemma~3]{BLL}). For (ii), the blow-up of the looped complement
+$J-M$ by $q$ is $J_n-A(M[q])$; it differs from the adjacency matrix of the complement of the underlying simple graph by a diagonal
+$0/1$ matrix, which moves every eigenvalue by at most $1$ (Weyl's inequality). The same counting argument applies.
+\end{proof}
+
+\section{The family $G_j$}\label{sec:family}
+Fix an integer $j\ge1$. The looped graph $G_j$ has $2j+5$ vertices
+\[
+A,\;B,\;p_0,\dots,p_j,\;q_0,\dots,q_j,\;e
+\]
+with loops at $A$ and $B$ only, and edges: $\{p_0,\dots,p_j\}$ and $\{q_0,\dots,q_j\}$ are cliques; $p_k\sim q_k$ for each $k$ (a
+perfect matching); $A\sim p_k$, $B\sim q_k$ and $e\sim p_k$ for all $k$; and $e\sim B$. Its weights are $a,b$ on $A,B$, $c$ on every
+$p_k$, $d$ on every $q_k$, and $e$ on the vertex $e$.
+
+The symmetric group $S_{j+1}$ permuting the indices $k$ acts on $G_j$ preserving weights. Hence $B(G_j,w)$ splits into
+(i) the \emph{quotient} on the classes $\{A\},\{B\},P,Q,\{e\}$, with matrix
+\[
+Q_j=\begin{pmatrix}
+a&0&(j+1)c&0&0\\
+0&b&0&(j+1)d&e\\
+a&0&jc&d&e\\
+0&b&c&jd&0\\
+0&b&(j+1)c&0&0
+\end{pmatrix},
+\]
+and (ii) the $2j$-dimensional space of vectors supported on $P\cup Q$ with $\sum_kx_{p_k}=\sum_kx_{q_k}=0$, on which $B(G_j,w)$ acts
+coordinatewise by $\begin{pmatrix}-c&d\\c&-d\end{pmatrix}$, with eigenvalues $0$ and $-(c+d)$, each of multiplicity $j$.
+Thus
+\begin{equation}\label{eq:specG}
+\spec B(G_j,w)=\spec Q_j\ \cup\ \{0^{(j)},\,(-(c+d))^{(j)}\}.
+\end{equation}
+One checks that $\det(tI-Q_j)=t\,r_j(t)$ for a monic quartic $r_j$ (its coefficients are polynomials in $a,b,c,d,e,j$; see the Lean
+file, theorem \texttt{det\_Qm}). For the complement $\overline{G_j}=J-G_j$ (loops toggled), the quotient is
+$\overline Q_j=\mathbf 1\,(a,b,(j+1)c,(j+1)d,e)-Q_j$ and on the sum-zero space the action is
+$\begin{pmatrix}c&-d\\-c&d\end{pmatrix}$, with eigenvalues $0$ and $c+d$, each of multiplicity $j$:
+\begin{equation}\label{eq:specGbar}
+\spec B(\overline{G_j},w)=\spec\overline Q_j\ \cup\ \{0^{(j)},\,(c+d)^{(j)}\}.
+\end{equation}
+Complementation maps the extremal graphs of \eqref{eq:c1} onto those of \eqref{eq:c2} with $i=j+1$; this is why one family serves
+both conjectures.
+
+\paragraph{The weights} Put
+\[
+a=\frac14+\frac1{8j+8},\quad b=\frac14+\frac3{8j+24},\quad c=\frac1{4j+6},\quad d=\frac1{4j+10},
+\]
+and define two values of $e$:
+\[
+e_A=\frac{4(j+2)\,N_A(j)}{(2j+3)(2j+5)^2\,D_A(j)},\qquad e_B=\frac{4(j+2)\,N_B(j)}{(2j+3)\,D_B(j)},
+\]
+where
+\begin{align*}
+N_A&=64j^6+832j^5+4408j^4+12184j^3+18514j^2+14614j+4647,\\
+D_A&=64j^6+928j^5+5368j^4+15916j^3+25618j^2+21253j+7086,\\
+N_B&=16j^4+112j^3+274j^2+282j+105,\\
+D_B&=64j^6+864j^5+4600j^4+12420j^3+18010j^2+13371j+4002.
+\end{align*}
+$e_A$ is the unique value of $e$ for which $-(c+d)$ is a root of $r_j$, and $e_B$ the unique value for which $c+d$ is a root of
+$\det(tI-\overline Q_j)$ (both conditions are affine in $e$). Both are positive since every coefficient is positive. Let $W=a+b+(j+1)(c+d)+e$ be
+the total weight ($W_A$, $W_B$ for the two choices) and
+\[
+\tau=\frac{j+2}{2j+3}\,W-(c+d)\qquad(\tau_A,\tau_B).
+\]
+These weights are not optimal; they were chosen as simple rational functions close to the numerically optimal weights
+(Section~\ref{sec:numerics}) for which all the required sign conditions hold for every $j$.
+
+\section{Proofs}\label{sec:proofs}
+\begin{lemma}\label{lem:signs}
+Write $u=j-1\ge0$. For every real $j\ge1$ the following hold, where $r_j$ uses $e=e_A$ in (A1)--(A3), and $e=e_B$ elsewhere,
+and $\overline p_j(t)=\det(tI-\overline Q_j)$:
+\begin{enumerate}
+\item[(A1)] $r_j(\tau_A)>0$; \quad (A2) $r_j(W_A/2)<0$; \quad (A3) $W_A/2>\tau_A$ and $\tau_A+c+d>0$;
+\item[(B1)] $\overline p_j(-\tau_B)>0$; \quad (B2) $\overline p_j'(c+d)<0$; \quad (B3) $\tau_B+c+d>0$;
+\item[(C1)] $r_j(\tau_B)>0$; \quad (C2) $r_j(W_B/2)<0$; \quad (C3) $W_B/2>\tau_B$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Each quantity is a rational function of $j$. After substituting $j=u+1$ and clearing the (positive) denominators, each numerator is
+a polynomial in $u$ all of whose coefficients have the sign claimed (for example the numerator of $r_j(\tau_A)/(\tau_A+c+d)$ has
+degree $31$ in $u$ with all coefficients positive, and that of $r_j(W_A/2)/(W_A/2+c+d)$ has degree $29$ with all coefficients
+negative), so the sign holds for all $u\ge0$.\begin{sloppypar} The polynomials are produced and checked by the script \texttt{proof\_C.py},
+\texttt{proof\_C2.py}, \texttt{proof\_alpha.py} (exact rational arithmetic in SymPy). Independently, all statements were
+formalised in Lean~4 with Mathlib with $j=s^2+1$, $s\in\mathbb R$ arbitrary (file \texttt{C75Spec.lean}, theorems
+\texttt{A\_r\_tau\_pos}, \texttt{A\_r\_half\_neg}, \texttt{A\_half\_gt\_tau}, \texttt{A\_tau\_plus\_cd\_pos}, \texttt{B\_pK\_mtau\_pos},
+\texttt{B\_dpK\_cd\_neg}, \texttt{B\_tau\_plus\_cd\_pos}, \texttt{C\_r\_tau\_pos}, \texttt{C\_r\_half\_neg}, \texttt{C\_half\_gt\_tau},
+together with \texttt{eA\_pos}, \texttt{eB\_pos}, \texttt{qA\_zero}, \texttt{pK\_zero} for the defining properties of $e_A,e_B$ and
+\texttt{det\_Qm}, \texttt{det\_QK} for the determinant expansions); the Lean kernel accepts all of them, each proved by
+\texttt{field\_simp}, \texttt{ring} and \texttt{positivity}.\end{sloppypar}
+\end{proof}
+
+\begin{theorem}\label{thm:A}
+For every integer $j\ge1$, $s_{1,j}>\frac{j+2}{2j+3}$.
+\end{theorem}
+\begin{proof}
+Take $G_j$ with $e=e_A$. Since $r_j(-(c+d))=0$, $\kappa(t)=r_j(t)/(t+c+d)$ is a monic cubic. As $\tau_A+c+d>0$ and
+$W_A/2+c+d>0$, (A1)--(A3) give $\kappa(\tau_A)>0>\kappa(W_A/2)$ with $\tau_A<W_A/2$. Hence $\kappa$ has a root in
+$(\tau_A,W_A/2)$ and, being monic, another root in $(W_A/2,\infty)$: $Q_j$ has two eigenvalues larger than $\tau_A$. By
+\eqref{eq:specG}, $-(c+d)$ is an eigenvalue of $B(G_j,w)$ of multiplicity at least $j+1$ ($j$ from the sum-zero space and one
+from $Q_j$). Lemma~\ref{lem:lower}(i) with $i=1$, $T_1=\mu_2$ and $T_2=-(c+d)$ gives
+\[
+s_{1,j}\ \ge\ \frac{\mu_2+c+d}{W_A}\ >\ \frac{\tau_A+c+d}{W_A}=\frac{j+2}{2j+3}.\qedhere
+\]
+\end{proof}
+
+\begin{theorem}\label{thm:B}
+For every integer $i\ge2$, $s_{i,0}>\frac{i+1}{2i+1}$.
+\end{theorem}
+\begin{proof}
+Let $j=i-1\ge1$ and take $\overline{G_j}$ with $e=e_B$. The quintic $\overline p_j$ is monic with $\overline p_j(c+d)=0$ and
+$\overline p_j'(c+d)<0$ (B2), so it has a root larger than $c+d$; with \eqref{eq:specGbar}, $B(\overline{G_j},w)$ has at least
+$j+2=i+1$ eigenvalues $\ge c+d>0$. Since $\overline p_j(-\tau_B)>0$ (B1) and $\overline p_j(t)\to-\infty$ as $t\to-\infty$, it has
+a root $<-\tau_B$. By Lemma~\ref{lem:lower}(i) with $T_1=c+d$ and $T_2$ that root,
+\[
+s_{i,0}\ >\ \frac{(c+d)+\tau_B}{W_B}=\frac{j+2}{2j+3}=\frac{i+1}{2i+1}.\qedhere
+\]
+\end{proof}
+
+\begin{theorem}\label{thm:alpha}
+For every integer $j\ge1$, $\alpha_{2,j+2}>\frac{j+2}{2j+3}$.
+\end{theorem}
+\begin{proof}
+Take $G_j$ with $e=e_B$. As in Theorem~\ref{thm:B}, $\overline{G_j}$ has at least $j+2$ eigenvalues $\ge c+d>0$, i.e.\ $\lambda_{j+2}
+(B(\overline{G_j},w))\ge c+d$. By (C1)--(C3), the monic quartic $r_j$ satisfies $r_j(\tau_B)>0>r_j(W_B/2)$ with $W_B/2>\tau_B$, so
+it has a root in $(\tau_B,W_B/2)$ and another above $W_B/2$; thus $\mu_2(B(G_j,w))>\tau_B$. Lemma~\ref{lem:lower}(ii) with $T_1=\mu_2$, $T_2=c+d$ gives
+$\alpha_{2,j+2}>(\tau_B+c+d)/W_B=\frac{j+2}{2j+3}$.
+\end{proof}
+
+\begin{proposition}\label{prop:s0j}
+For every $j\ge1$, $s_{0,j}\ge\frac{4j+8}{4j+7}>\frac{(2j+5)+\sqrt{4j^2+16j+17}}{4(j+2)}$.
+\end{proposition}
+\begin{proof}
+Let $k=j+2$ and $H=J_{2k-1}\vee\overline{kJ_2}$ (the graph of \cite[Proposition~5]{AAL}: a looped clique on $2k-1$ vertices completely joined to the unlooped complete multipartite graph
+$K_{2,\dots,2}$ with $k$ parts of size two), on $4k-1=4j+7$ vertices. Its largest eigenvalue is $4k-2$, and it has the eigenvalue
+$-2$ with multiplicity $k-1=j+1$ (eigenvectors: $1$ on both vertices of one part, $-1$ on both vertices of another part, $0$
+elsewhere), so
+$\lambda_1-\lambda_{n-j}\ge 4k-2+2=4k$ and, by Lemma~\ref{lem:lower}(i) with unit weights, $s_{0,j}\ge\frac{4j+8}{4j+7}$. Finally
+$\frac{4j+8}{4j+7}>\frac{(2j+5)+\sqrt{4j^2+16j+17}}{4(j+2)}$ is equivalent to $(8j^2+30j+29)^2>(4j^2+16j+17)(4j+7)^2$, and the
+difference of the two sides is exactly $4j+8>0$.
+\end{proof}
+
+\begin{proposition}\label{prop:s01}
+$s_{0,1}\ge\rho$, where $\rho=1.09261422732522747\ldots$ is the largest root of $432x^3-540x^2+45x+32$.
+\end{proposition}
+\begin{proof}
+For $h>0$ let $M$ be the looped graph on $\{h,p_1,p_2,z\}$ with a loop at $h$ and edges $hp_1,hp_2,p_1p_2,hz$, with weights
+$h,1,1,1/h$, so $W=h+2+1/h=(h+1)^2/h$. The vector $(0,1,-1,0)$ gives the eigenvalue $-1$ of $B(M,w)$, and the quotient on the
+classes $\{h\},\{p_1,p_2\},\{z\}$ is $\begin{pmatrix}h&2&1/h\\h&1&0\\h&0&0\end{pmatrix}$, whose characteristic polynomial is
+$(t+1)\bigl(t^2-(h+2)t+1\bigr)$. So $B(M,w)$ has the eigenvalue $-1$ twice and the largest eigenvalue
+$\lambda_+=\frac{h+2+\sqrt{h^2+4h}}2$. Lemma~\ref{lem:lower}(i) with $(i,j)=(0,1)$ gives, for every rational $h>0$,
+\[
+s_{0,1}\ \ge\ V(h)=\frac{\lambda_++1}{W}=\frac{h\bigl(h+4+\sqrt{h^2+4h}\bigr)}{2(h+1)^2},
+\]
+and by continuity for every real $h>0$. A direct computation gives $V'(h)=0\iff h^3-21h+16=0$ (for $h>0$, after rationalising),
+and at the largest root $h^*=4.13940995\ldots$ the value $V(h^*)$ is the root $\rho$ of $432x^3-540x^2+45x+32$ (minimal polynomial
+computed exactly). Since $\rho>\frac{12}{11}>\frac{7+\sqrt{37}}{12}=1.0902\ldots$, this also improves the bound $12/11$ implied by
+\cite{AAL}.
+\end{proof}
+All our local searches for $s_{0,1}$ (Section~\ref{sec:numerics}) converged to this weighted graph.
+
+\section{Certified values and conjectures}\label{sec:numerics}
+\paragraph{Search} For each pair $(i,j)$ we maximised $(\mu_{i+1}-\mu_{k-j})/W$ (with zeros added as in Lemma~\ref{lem:blowup})
+over looped graphs on $k\le16$ vertices and weights $w$: a local search over $0/1$ matrices with vertex-splitting moves, an inner
+gradient ascent in $w$ (the derivative of a simple eigenvalue $\mu$ with unit eigenvector $v$ of $D^{1/2}MD^{1/2}$ in $w_v$ is
+$\mu v_v^2/w_v$) and a final Nelder--Mead polish. Allowing fractional entries $M_{uv}\in[0,1]$ (graphons) never helped: the ascent
+returned to $0/1$ matrices. For $(1,1)$ and $(2,0)$ all runs converged to $G_1$ and its complement, respectively.
+
+\paragraph{Certificates} A value found by search is a lower bound only after certification. For each optimum $(M,w)$ we rounded
+$w$ to integers $q\approx10^7w$, computed the characteristic polynomial of $B(M,q)$ exactly over $\mathbb Q$ (Berkowitz's
+division-free algorithm), and counted its roots above a rational $T_1$ and below a rational $T_2$, with multiplicity, by Sturm
+sequences in exact arithmetic. Lemma~\ref{lem:lower} then gives $s_{i,j}\ge(T_1-T_2)/\sum q$. Table~\ref{tab:cert} lists the
+certified bounds together with the previously best known lower bounds from \cite[Tables~1 and 4]{AAL} and the upper bounds of
+\cite{BLL,AAL}. For $(1,j)$, $(j+1,0)$ and $(2,j+2)$ with $j\le6$ the certified values come from $G_j$ with numerically optimal
+weights; the same weights give the same value for all three quantities.
+
+\begin{table}[ht]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllll}
+\toprule
+parameter & previous lower bd. & new certified lower bd. & source & upper bd.\\
+\midrule
+$s_{0,1}$ & $1.0902$ (Conj.~3) & $1.0926142$ ($\rho$, Prop.~\ref{prop:s01}) & exact & $1.1124$\\
+$s_{0,2}$ & $1.0664$ (Conj.~3) & $1.0668645$ & search & $1.0774$\\
+$s_{0,3}$ & $1.0524$ (Conj.~3) & $1.0526315$ ($20/19$, Prop.~\ref{prop:s0j}) & exact & $1.0590$\\
+$s_{0,4}$ & $1.0434$ (Conj.~3) & $1.0434782$ ($24/23$, Prop.~\ref{prop:s0j}) & exact & $1.0477$\\
+$s_{1,1}$ & $0.6000$ (Conj.~1) & $0.6107661$ & $G_1$ & $0.6124$\\
+$s_{1,2}$ & $0.5714$ (Conj.~1) & $0.5761108$ & search & $0.5774$\\
+$s_{1,3}$ & $0.5556$ (Conj.~1) & $0.5577610$ & $G_3$ & $0.5590$\\
+$s_{1,4}$ & $0.5455$ (Conj.~1) & $0.5467286$ & $G_4$ & $0.5477$\\
+$s_{2,0}$ & $0.6000$ (Conj.~2) & $0.6107661$ & $\overline{G_1}$ & $0.6123$\\
+$s_{3,0}$ & $0.5714$ (Conj.~2) & $0.5760497$ & search & $0.5774$\\
+$s_{4,0}$ & $0.5556$ (Conj.~2) & $0.5577610$ & $\overline{G_3}$ & $0.5590$\\
+$s_{2,2}$ & $0.4467$ & $0.4552923$ & search & $0.4564$\\
+$s_{3,1}$ & $0.4467$ & $0.4536071$ & search & $0.4564$\\
+$\alpha_{2,3}$ & $0.6000$ & $0.6107661$ & $G_1$ & $0.6124$\\
+$\alpha_{2,4}$ & $0.5714$ & $0.5757893$ & $G_2$ & $0.5774$\\
+$\alpha_{2,5}$ & $0.5556$ & $0.5577610$ & $G_3$ & $0.5590$\\
+\bottomrule
+\end{tabular}
+\caption{Certified lower bounds (rounded down). ``Search'': certified graph found by local search; ``$G_j$'': the family of
+Section~\ref{sec:family} with numerically optimal weights. Previous bounds and upper bounds: \cite[Tables~1 and 4]{AAL}.}
+\label{tab:cert}
+\end{table}
+
+\paragraph{The optimal weights of $G_j$} Maximising $(\mu_2+c+d)/W$ over the weights of $G_j$ under the constraint that
+$-(c+d)$ is an eigenvalue of $Q_j$ (a Lagrange system solved by Newton continuation in $j$, at 50 digits, for $j\le102400$) gives
+an excess over $\frac{j+2}{2j+3}$ of $\approx\frac5{16}j^{-3}$, with optimal weights (normalised to $W=1$)
+\[
+a\approx\tfrac14+\tfrac1{8j},\quad b\approx\tfrac14+\tfrac3{8j},\quad e\approx\tfrac1{2j^2},\]\[c\approx\tfrac1{4j}-\tfrac3{8j^2},\quad
+d\approx\tfrac1{4j}-\tfrac5{8j^2}.
+\]
+The explicit weights of Section~\ref{sec:family} capture the first-order terms; their excess is also $\approx0.3125\,j^{-3}$ for
+large $j$ and $0.0065$ at $j=1$. These asymptotic statements are numerical.
+
+\paragraph{Conjectures} For $j=1$ we solved the Lagrange system after the symmetry reduction to $250$ digits: the optimum of
+$G_1$ is $0.61076813526568573987\ldots$, which agrees to $240$ digits with the largest real root of
+\[
+624x^6+1424x^5+892x^4-1056x^3-473x^2+176x+32,
+\]
+and the optimum of $\overline{G_1}$ for $s_{2,0}$ has the same value to $240$ digits.
+\begin{conjecture}\label{conj:s11}
+$s_{1,1}=s_{2,0}=\alpha_{2,3}=0.61076813526568\ldots$, the largest real root of $624x^6+1424x^5+892x^4-1056x^3-473x^2+176x+32$.
+\end{conjecture}
+\begin{conjecture}
+$s_{0,1}=\rho=1.0926142273\ldots$, the largest root of $432x^3-540x^2+45x+32$.
+\end{conjecture}
+\begin{conjecture}[duality]
+$s_{i,j}=s_{j+1,i-1}$ for all $i\ge1$, $j\ge0$, and $\alpha_{2,j+2}=s_{1,j}$ for all $j\ge1$.
+\end{conjecture}
+The duality is suggested by complementation: since $A(G)+A(\overline G)=J$ for looped graphs, Weyl's inequalities give
+$-\lambda_{n-k+1}(G)\le\lambda_k(\overline G)\le-\lambda_{n-k+2}(G)$ (cf.\ \cite[Lemma~15]{AAL}), so complementation exchanges
+the roles of the top and bottom eigenvalues with a shift of one index; it maps the extremal graphs of \eqref{eq:c1} for $j$ onto
+those of \eqref{eq:c2} for $i=j+1$. The pairs $(1,1)/(2,0)$ and
+$(2,2)/(3,1)$ in Table~\ref{tab:cert} are dual, as are the values $(1,j)/(j+1,0)$ from $G_j$. (The searches for $(1,2)$ and $(3,0)$
+reached $0.5761108$ and $0.5760497$; we believe the difference is a search artefact.) Finally, the searches support
+\cite[Conjecture~6]{AAL}: for $\alpha_{1,k}$, $k=3,4,5$, they reach exactly $4k/(4k-1)$ and nothing larger.
+
+\section{Verification}\label{sec:verif}
+All claims labelled as proved rest on exact computation:
+\begin{enumerate}
+\item The sign conditions of Lemma~\ref{lem:signs} were derived symbolically (SymPy, exact rationals) and, independently,
+formalised and checked in Lean~4 with Mathlib for all real $j\ge1$ (file \texttt{C75Spec.lean}, $38$ theorems, no \texttt{sorry};
+\texttt{\#print axioms} shows only the standard axioms \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}). Beyond
+the sign conditions, the Lean file proves the root-counting steps of Theorems~\ref{thm:A}--\ref{thm:alpha} at the level of the
+quotient matrices: theorems \texttt{thmA}, \texttt{thmB}, \texttt{thmC} assert the existence of the required eigenvalues of
+$Q_j$ and $\overline Q_j$ (via the intermediate value theorem) together with the final inequality
+$\frac{j+2}{2j+3}<(\mu+c+d)/W$, and \texttt{block\_G}, \texttt{block\_Gbar} compute the $2\times2$ blocks on the sum-zero space.
+The equitable-partition decomposition \eqref{eq:specG}--\eqref{eq:specGbar} and Lemmas~\ref{lem:blowup}--\ref{lem:lower} are not
+formalised. As a control, changing one coefficient of $e_A$ or one factor of $\tau_A$ makes the Lean check fail.
+\item The decomposition \eqref{eq:specG}--\eqref{eq:specGbar} is elementary; as an independent test, a separate program builds the
+full $(2j+5)\times(2j+5)$ matrices $B(G_j,w)$ and $B(\overline{G_j},w)$ for $j=1,\dots,12$, computes their characteristic
+polynomials exactly (Berkowitz over $\mathbb Q$), divides out $(t+c+d)^j$ (resp.\ $(t-c-d)^j$) exactly, and confirms the root
+counts used in Theorems~\ref{thm:A} and~\ref{thm:B} by Sturm sequences.
+\item The entries of Table~\ref{tab:cert} were certified as described in Section~\ref{sec:numerics}; the graphs and integer
+weights are in the supplementary files.
+\end{enumerate}
+The code, data and the Lean file are available at [repository to be added].
+
+\paragraph{Declaration of generative AI use} During the preparation of this work the author used Claude (Anthropic) to write and
+run the search, certification and verification code and to draft the manuscript. The author reviewed and edited the content as
+needed and takes full responsibility for the content of the publication.
+
+\begin{thebibliography}{9}
+\bibitem{AAL} S.~Agarwal, C.~Antley, J.~Aulenbacher, G.~Brooks, I.~Gonzalez, L.~Hawranick, W.~Linz, L.~Lu, A.~Williams,
+Generalized Nordhaus--Gaddum inequalities for eigenvalues, arXiv:2607.15941v2 (2026).
+\bibitem{BRTU} J.~Breen, A.~W.~N.~Riasanovsky, M.~Tait, J.~Urschel, Maximum spread of graphs and bipartite graphs,
+Comm.\ Amer.\ Math.\ Soc.\ 2 (2022) 417--480, doi:10.1090/cams/14.
+\bibitem{BLL} G.~Brooks, W.~Linz, L.~Lu, Maximum spectral gaps of graphs, Linear Algebra Appl.\ 730 (2026) 297--312,
+doi:10.1016/j.laa.2025.10.024.
+\end{thebibliography}
+\end{document}

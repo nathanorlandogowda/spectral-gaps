@@ -1,0 +1,1358 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+scratch/C75Mutant.lean:68:263: error: unsolved goals
+s : ℝ
+⊢ 12385596855240 + s ^ 2 * 64736684997096 + s ^ 4 * 158011920750960 + s ^ 6 * 239081201493704 +
+                              s ^ 8 * 250986187408248 +
+                            s ^ 10 * 193843540228960 +
+                          s ^ 12 * 113931724337088 +
+                        s ^ 14 * 51981394065280 +
+                      s ^ 16 * 18605194985984 +
+                    s ^ 18 * 5241147718144 +
+                  s ^ 20 * 1158120602624 +
+                s ^ 22 * 198607372288 +
+              s ^ 24 * 25911052288 +
+            s ^ 26 * 2485878784 +
+          s ^ 28 * 165380096 +
+        s ^ 30 * 6815744 +
+      s ^ 32 * 131072 =
+    12385820980260 + s ^ 2 * 64737408821904 + s ^ 4 * 158012966210220 + s ^ 6 * 239082090726840 +
+                              s ^ 8 * 250986680592648 +
+                            s ^ 10 * 193843726555616 +
+                          s ^ 12 * 113931772887680 +
+                        s ^ 14 * 51981402677888 +
+                      s ^ 16 * 18605195981056 +
+                    s ^ 18 * 5241147785728 +
+                  s ^ 20 * 1158120604672 +
+                s ^ 22 * 198607372288 +
+              s ^ 24 * 25911052288 +
+            s ^ 26 * 2485878784 +
+          s ^ 28 * 165380096 +
+        s ^ 30 * 6815744 +
+      s ^ 32 * 131072
+scratch/C75Mutant.lean:69:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:69:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:69:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:69:27: warning: This simp argument is unused:
+  pa
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:69:31: warning: This simp argument is unused:
+  pb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:69:35: warning: This simp argument is unused:
+  pc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:69:39: warning: This simp argument is unused:
+  pd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:69:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:69:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:69:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:69:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:69:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:79:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:79:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:79:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:79:27: warning: This simp argument is unused:
+  pa
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:79:31: warning: This simp argument is unused:
+  pb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:79:35: warning: This simp argument is unused:
+  pc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:79:39: warning: This simp argument is unused:
+  pd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:79:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:79:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:79:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:79:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:79:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+scratch/C75Mutant.lean:87:95: error: unsolved goals
+s : ℝ
+⊢ 58546944 + s ^ 2 * 161480064 + s ^ 4 * 192612096 + s ^ 6 * 129726848 + s ^ 8 * 53934336 + s ^ 10 * 14164480 +
+          s ^ 12 * 2292736 +
+        s ^ 14 * 208896 +
+      s ^ 16 * 8192 =
+    0
+scratch/C75Mutant.lean:88:16: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:88:20: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:88:45: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:88:49: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:88:53: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:88:57: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:88:63: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:93:13: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:93:20: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:93:41: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:93:49: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:93:53: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:93:57: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:93:63: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+scratch/C75Mutant.lean:98:3984: error: unsolved goals
+s : ℝ
+⊢ ⋯ + ⋯ + s ^ 84 * 250670131906118153437829741793943249482851076890295722711362045676136886815424512 +
+                                                                                                    s ^ 86 *
+                                                                                                      89962545198370915671763612353483245071103333686425869851373486747259940259233792 +
+                                                                                                  s ^ 88 *
+                                                                                                    30870827073490113042780431646579656396869500916306213147126636230103180339314688 +
+                                                                                                s ^ 90 *
+                                                                                                  10129522517075160200236840668275499655268878415117060644276814500426469915754496 +
+                                                                                              s ^ 92 *
+                                                                                                3178279763457925187659993407545364178979939786449237460635098622414069316976640 +
+                                                                                            s ^ 94 *
+                                                                                              953558837236469213449586112892659450554915943916522721433670525022831770599424 +
+                                                                                          s ^ 96 *
+                                                                                            273543466923680122821881640174021782438169180944464419840738264826300252291072 +
+                                                                                        s ^ 98 *
+                                                                                          75020722106591030200610749898971855235115215159544502335157187955918813265920 +
+                                                                                      s ^ 100 *
+                                                                                        19667346706889012143889053833071989891379765138580110914170538913309380313088 +
+                                                                                    s ^ 102 *
+                                                                                      4927585818704369533005844501096881866940905203001182152785214366934817046528 +
+                                                                                  s ^ 104 *
+                                                                                    1179616667466616496644798967308134122052426159555161338843995407980855033856 +
+                                                                                s ^ 106 *
+                                                                                  269736541723453445330353615968527966321212447492130189852992510360895356928 +
+                                                                              s ^ 108 *
+                                                                                58895686480182792729635069275368255413058207759201369176752497108080132096 +
+                                                                            s ^ 110 *
+                                                                              12274461875980555650699900292365798878877953125256344364742211178030170112 +
+                                                                          s ^ 112 *
+                                                                            2440640894727466382086248274459066589100545681758906477512366857004253184 +
+                                                                        s ^ 114 *
+                                                                          462775536325171235675920001017294857360615933466193934847196206651670528 +
+                                                                      s ^ 116 *
+                                                                        83629327836109038798188956673821881847729039645429544232297059944759296 +
+                                                                    s ^ 118 *
+                                                                      14394527548551132791008596081939109738476188489665818560901142013804544 +
+                                                                  s ^ 120 *
+                                                                    2358229188116066755475009778887003355895497434662416020052640498974720 +
+                                                                s ^ 122 *
+                                                                  367444375310666441545761011339534079037029280131904946882613455355904 +
+                                                              s ^ 124 *
+                                                                54406000199263327921141169563866263036175030044626609605925257871360 +
+                                                            s ^ 126 *
+                                                              7647976585791347282986729087445913216398857288076515672324348837888 +
+                                                          s ^ 128 *
+                                                            1019634776025885958416645080520420590742447255135103240765632937984 +
+                                                        s ^ 130 *
+                                                          128780345781352216803275847272941178208342520902465633278400397312 +
+                                                      s ^ 132 *
+                                                        15389335872897196488839456426933540036323936642098295705935282176 +
+                                                    s ^ 134 *
+                                                      1737634301986821539689740056859991467845806008614741436983672832 +
+                                                  s ^ 136 *
+                                                    185099726347905514793255600557753447565166061227775159865180160 +
+                                                s ^ 138 *
+                                                  18570893024569090597283189543775388211960713550810000180379648 +
+                                              s ^ 140 * 1751583857108841103312836972057909133900374433610887839350784 +
+                                            s ^ 142 * 154989201362610126454029649718449253668793944124628957921280 +
+                                          s ^ 144 * 12836358888669461999258355987077271167550118368406092644352 +
+                                        s ^ 146 * 992498149313640119279140638192837348388927113610930421760 +
+                                      s ^ 148 * 71433586766361590499879269837460279320250645761834876928 +
+                                    s ^ 150 * 4770154902004276473928241723901616841901501670901153792 +
+                                  s ^ 152 * 294439184345808853050743785336462149294221122533851136 +
+                                s ^ 154 * 16727494649259027399182175720542517702562618636500992 +
+                              s ^ 156 * 870339137116428320794569669424658177976139593547776 +
+                            s ^ 158 * 41234501368014470686156841854067674680331065098240 +
+                          s ^ 160 * 1766806769419852240599510098136892359592378368000 +
+                        s ^ 162 * 67910271960190930492634162279927087891874840576 +
+                      s ^ 164 * 2318460284412471329032632210989694970706788352 +
+                    s ^ 166 * 69446353265353604711135366082655462375817216 +
+                  s ^ 168 * 1796828722927208943356379101670583027367936 +
+                s ^ 170 * 39343799480215629199067123105486713389056 +
+              s ^ 172 * 708895388970157863553468704352687357952 +
+            s ^ 174 * 10091422261278972301032747863078076416 +
+          s ^ 176 * 106417683325909572968896363212308480 +
+        s ^ 178 * 739040299933057741072577968734208 +
+      s ^ 180 * 2535301200456458802993406410752 =
+    ⋯ + ⋯ + s ^ 80 * 11601399012158056042064199617458551687027924099612216700853717758027223684612096 +
+                                                                                                    s ^ 82 *
+                                                                                                      4472223205494555732432321407883450904169409909426312742798947078329500090499072 +
+                                                                                                  s ^ 84 *
+                                                                                                    1646456615023545989709908174392867973322121066435957611382098779454729762111488 +
+                                                                                                s ^ 86 *
+                                                                                                  578948043848963385732172687882311143285504156316799390916077312732562011979776 +
+                                                                                              s ^ 88 *
+                                                                                                194455461019422684539891125503713375144531298920299361493938447303088223027200 +
+                                                                                            s ^ 90 *
+                                                                                              62387978894146724798318228038188179065523687949482613413268591658889321119744 +
+                                                                                          s ^ 92 *
+                                                                                            19119261950661318701211350321945784550746183635768578156033341555811788259328 +
+                                                                                        s ^ 94 *
+                                                                                          5596289479070041606969166382004497780505616469585997602645920843892999061504 +
+                                                                                      s ^ 96 *
+                                                                                        1564362785123657994397230513885875430923179521524132072984817446427375435776 +
+                                                                                    s ^ 98 *
+                                                                                      417553530496888085629789086025037355980643366785426318139255986865880170496 +
+                                                                                  s ^ 100 *
+                                                                                    106397793059822037318390822566291613250148314773768423507885575504014606336 +
+                                                                                s ^ 102 *
+                                                                                  25875333593915729518108944740407914364076423538655465202990296099673079808 +
+                                                                              s ^ 104 *
+                                                                                6003952828705800540971198465983871286219920254865520269170959960793677824 +
+                                                                            s ^ 106 *
+                                                                              1328705668791060323849374151359609319688795184638292471210588372664844288 +
+                                                                          s ^ 108 *
+                                                                            280335969518973945381099589803336305174152493071793890128709213428383744 +
+                                                                        s ^ 110 *
+                                                                          56361243747202966502839518939093660487769242860095990017141955929047040 +
+                                                                      s ^ 112 *
+                                                                        10791967673905324688985721756188265313628653543470108228570992821141504 +
+                                                                    s ^ 114 *
+                                                                      1966877934411818326506477597688989474867566984982384710732882108219392 +
+                                                                  s ^ 116 *
+                                                                    340972292918619745053356844366407791607560566018204631469919247007744 +
+                                                                s ^ 118 *
+                                                                  56182552202797408873478244467945735927478678374187335115871883362304 +
+                                                              s ^ 120 *
+                                                                8791546747840726907202391161019197632600046743508919190707295485952 +
+                                                            s ^ 122 *
+                                                              1305308874883871061662330461098211605310788012030074801975845715968 +
+                                                          s ^ 124 *
+                                                            183698942816441357455388600709541956255659144133322291886017216512 +
+                                                        s ^ 126 *
+                                                          24477157095348341222098380403623935096523161248905685458120343552 +
+                                                      s ^ 128 *
+                                                        3084192528324803293919788643100773954553696373918860300731285504 +
+                                                    s ^ 130 *
+                                                      366992756379892144915385971123909789889155112236472973364559872 +
+                                                  s ^ 132 *
+                                                    41177109884473675048190928381922437584153088409309011469402112 +
+                                                s ^ 134 *
+                                                  4349238444297939246353094055712259106058609882000460718538752 +
+                                              s ^ 136 * 431645024963918262633467960170029571398004369812929407614976 +
+                                            s ^ 138 * 40170115220572299017073297671438839519392361356807186153472 +
+                                          s ^ 140 * 3497397375162039312775824104902476767581139951562166108160 +
+                                        s ^ 142 * 284141706274570924969980877367214292418378464737022181376 +
+                                      s ^ 144 * 21479063619001143155258228850126728572936445052594421760 +
+                                    s ^ 146 * 1505785301659200001915809027009462414681651605904818176 +
+                                  s ^ 148 * 97534526118868671700959340033276617849024573457039360 +
+                                s ^ 150 * 5812255075538017620246879268674476585552313252315136 +
+                              s ^ 152 * 317085355312197028535825064444305397205326356283392 +
+                            s ^ 154 * 15745237183069313371513104208667349042212177444864 +
+                          s ^ 156 * 706820304976221700547976733949134548558629830656 +
+                        s ^ 158 * 28452559897803265338615521677137200917424111616 +
+                      s ^ 160 * 1016926194698707950845859629365107059180175360 +
+                    s ^ 162 * 31877521715639415084522188182559820250873856 +
+                  s ^ 164 * 862843218782131993367314743357060274978816 +
+                s ^ 166 * 19757846773447600991903699077026595995648 +
+              s ^ 168 * 372164292523982472929744132343649533952 +
+            s ^ 170 * 5536665988697122027965545989781061632 +
+          s ^ 172 * 60997247336675770795075129328009216 +
+        s ^ 174 * 442410059479652061122349418676224 +
+      s ^ 176 * 1584563250285286751870879006720
+scratch/C75Mutant.lean:99:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:99:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:99:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:99:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:99:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+scratch/C75Mutant.lean:108:3549: error: unsolved goals
+s : ℝ
+⊢ ⋯ - ⋯ - s ^ 72 * 144752308968400739048838194039412383219618053010817376652620786550719243091968 -
+                                                                                                    s ^ 74 *
+                                                                                                      61158684570495349032659907890752365557918267277694379244386757086142560993280 -
+                                                                                                  s ^ 76 *
+                                                                                                    24607759625175027052181500877038937587394610509662095391559912322635864735744 -
+                                                                                                s ^ 78 *
+                                                                                                  9431333684908008614020842028948924831808501568875178096884987086252797853696 -
+                                                                                              s ^ 80 *
+                                                                                                3443840767063546210668902000014985530356785170650763494898730107189254422528 -
+                                                                                            s ^ 82 *
+                                                                                              1198230404059957052463079364051538147624817061822931583270540224056371707904 -
+                                                                                          s ^ 84 *
+                                                                                            397283289384662519040534377618470812786753056666963629427160706868368637952 -
+                                                                                        s ^ 86 *
+                                                                                          125526528439622777880429496124675767566802289223633500747792282825871327232 -
+                                                                                      s ^ 88 *
+                                                                                        37795129467899030184740049289692476681088407273264681110117853368607047680 -
+                                                                                    s ^ 90 *
+                                                                                      10843470425619777489544908604324877218133747238896849037572647248927391744 -
+                                                                                  s ^ 92 *
+                                                                                    2963991296491613962954709939818108263016228207544225356887952790889955328 -
+                                                                                s ^ 94 *
+                                                                                  771760108582133484439599867112753946368137902275743459706238721511653376 -
+                                                                              s ^ 96 *
+                                                                                191373223941823550278398389489525385490109027673771514240590506367123456 -
+                                                                            s ^ 98 *
+                                                                              45179920793058864666947661200495688017796435902228833081623231636439040 -
+                                                                          s ^ 100 *
+                                                                            10151299444348128965167201012121883442867142968020527085152884037255168 -
+                                                                        s ^ 102 *
+                                                                          2169848759577572731869512513681323591658493800788725279210417711742976 -
+                                                                      s ^ 104 *
+                                                                        441022475914085603572051250640056139567456906891825315469818647805952 -
+                                                                    s ^ 106 *
+                                                                      85187846708897783786028651569541935575558645375441416946042527547392 -
+                                                                  s ^ 108 *
+                                                                    15628274841405015608827749108147231907156181990486212301909894627328 -
+                                                                s ^ 110 *
+                                                                  2721185706746022089507095216435290405389923128075100935181970702336 -
+                                                              s ^ 112 *
+                                                                449345334347957831598942421605216207895949638023713097871725166592 -
+                                                            s ^ 114 *
+                                                              70307126905775461967436223446086655024916150056107092103382695936 -
+                                                          s ^ 116 *
+                                                            10413463674397471693698030614213788996995352244993888572089040896 -
+                                                        s ^ 118 *
+                                                          1458481803948489682832231352388496814369489010827489506687451136 -
+                                                      s ^ 120 *
+                                                        192929582588259177359119386586567942080170429887146260739129344 -
+                                                    s ^ 122 *
+                                                      24072101358797293623072851445642453494232614006750387468500992 -
+                                                  s ^ 124 *
+                                                    2828842297061159328511886529438806670610503273035693788495872 -
+                                                s ^ 126 * 312589451116258040976934690710324207600833861317200749527040 -
+                                              s ^ 128 * 32420667501908348382624036281196419761147545710211134128128 -
+                                            s ^ 130 * 3149718385018619229163265009143318840040485336739819290624 -
+                                          s ^ 132 * 285982368368307963147776646101271187374555672618247127040 -
+                                        s ^ 134 * 24205799492603060091320248747453876965536268514307866624 -
+                                      s ^ 136 * 1904435819912494585916982132397446057410320637244735488 -
+                                    s ^ 138 * 138825213871772435890440466554946899257531168727236608 -
+                                  s ^ 140 * 9341500696958479973165322781209980375818826267230208 -
+                                s ^ 142 * 577783434485410606941399644003801642143376987914240 -
+                              s ^ 144 * 32687223003766248028983351422788308670804880523264 -
+                            s ^ 146 * 1681750091630128618264437095129151641591931207680 -
+                          s ^ 148 * 78157386594262913103672905469523454723096576000 -
+                        s ^ 150 * 3254456564392053163770562210155187994854686720 -
+                      s ^ 152 * 120226094484767445719845724956355104520273920 -
+                    s ^ 154 * 3892337189923242647327953112668376108367872 -
+                  s ^ 156 * 108729379141830094372402747682471498743808 -
+                s ^ 158 * 2567580432000194128879806925797995839488 -
+              s ^ 160 * 49839814855415401194737052779630559232 -
+            s ^ 162 * 763558722473697068570301640868888576 -
+          s ^ 164 * 8656830514799992856510882557984768 -
+        s ^ 166 * 64570952449125435138738319523840 -
+      s ^ 168 * 237684487542793012780631851008 =
+    ⋯ - ⋯ - s ^ 72 * 144752440132400893601532880704648350270508264460019494617521106538200836341760 -
+                                                                                                    s ^ 74 *
+                                                                                                      61158732591914195670576503152964013538410965502505049204191066614993157881856 -
+                                                                                                  s ^ 76 *
+                                                                                                    24607776316168991235387975486784346521468569518481833695569356143229128409088 -
+                                                                                                s ^ 78 *
+                                                                                                  9431339192982791233756416748554751657348997117439565263343009306110014259200 -
+                                                                                              s ^ 80 *
+                                                                                                3443842492913374803678843813787663108091967122728382424736946093349570347008 -
+                                                                                            s ^ 82 *
+                                                                                              1198230917486794828287680146871004797718830316518730270752713782908225060864 -
+                                                                                          s ^ 84 *
+                                                                                            397283434390322803496449763001439874662686428873033650987549788586471587840 -
+                                                                                        s ^ 86 *
+                                                                                          125526567312965262094090579851672260033806048767811124660669181728101761024 -
+                                                                                      s ^ 88 *
+                                                                                        37795139357523274391638030289567967440971473700002501858267880066962685952 -
+                                                                                    s ^ 90 *
+                                                                                      10843472812546262966803984050679801219410780807075956327591377883713503232 -
+                                                                                  s ^ 92 *
+                                                                                    2963991842839040588390001343289454159142830798188760244956287055354134528 -
+                                                                                s ^ 94 *
+                                                                                  771760227125211315758475576362941826863030446127163061858041195397120000 -
+                                                                              s ^ 96 *
+                                                                                191373248310599902217029012970259796789478931054138891104011571817349120 -
+                                                                            s ^ 98 *
+                                                                              45179925536333340344228609456524755391368059643679508707994879513329664 -
+                                                                          s ^ 100 *
+                                                                            10151300317939320784797379744873758325850136240959771977718953280536576 -
+                                                                        s ^ 102 *
+                                                                          2169848911695718387222742973783413308780430153794622971738914375598080 -
+                                                                      s ^ 104 *
+                                                                        441022500935365462164392682832705956029767270587152619869003178835968 -
+                                                                    s ^ 106 *
+                                                                      85187850592711675054507403300860167032537296012182432732513927430144 -
+                                                                  s ^ 108 *
+                                                                    15628275409655130652146805304880189379011941564475770746056470429696 -
+                                                                s ^ 110 *
+                                                                  2721185785018033324447825517191445669981919668664465590705635459072 -
+                                                              s ^ 112 *
+                                                                449345344483530067137666148208157517682785213642637785678252867584 -
+                                                            s ^ 114 *
+                                                              70307128137692917358911170554429717841371900792334081805204324352 -
+                                                          s ^ 116 *
+                                                            10413463814692374116819611112708272702230300670410925291796955136 -
+                                                        s ^ 118 *
+                                                          1458481818889233273605661657955781593423488852580278981839814656 -
+                                                      s ^ 120 *
+                                                        192929584072861367788590571057321355575874053376012557133807616 -
+                                                    s ^ 122 *
+                                                      24072101496097533159356448457351960850119468387252570228260864 -
+                                                  s ^ 124 *
+                                                    2828842308846165208812168378066089797943075249356985807667200 -
+                                                s ^ 126 * 312589452052079449203960159200835790934338644675773121691648 -
+                                              s ^ 128 * 32420667570405125263868651026802769393785610617909978071040 -
+                                            s ^ 130 * 3149718389620469244799563488529397529569919072947075547136 -
+                                          s ^ 132 * 285982368650705488256457100075367157941975016586463936512 -
+                                        s ^ 134 * 24205799508342064671070837983692321030071476025127075840 -
+                                      s ^ 136 * 1904435820703813250861423279320058419676024711680098304 -
+                                    s ^ 138 * 138825213907374290507615273302537703048956452098015232 -
+                                  s ^ 140 * 9341500698377755692230330016998568219995200303398912 -
+                                s ^ 142 * 577783434534935880712288593464714927338014015225856 -
+                              s ^ 144 * 32687223005255605938378345630312050992656743923712 -
+                            s ^ 146 * 1681750091667947757137635164673988077286368215040 -
+                          s ^ 148 * 78157386595051429861621202752335871250947637248 -
+                        s ^ 150 * 3254456564405014410682418108147272589907066880 -
+                      s ^ 152 * 120226094484924940784433748533758733250985984 -
+                    s ^ 154 * 3892337189924500394407867059027673618579456 -
+                  s ^ 156 * 108729379141835046132559889203571095240704 -
+                s ^ 158 * 2567580432000194128879806925797995839488 -
+              s ^ 160 * 49839814855415401194737052779630559232 -
+            s ^ 162 * 763558722473697068570301640868888576 -
+          s ^ 164 * 8656830514799992856510882557984768 -
+        s ^ 166 * 64570952449125435138738319523840 -
+      s ^ 168 * 237684487542793012780631851008
+scratch/C75Mutant.lean:109:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:109:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:109:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:109:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:109:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:109:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+scratch/C75Mutant.lean:119:438: error: unsolved goals
+s : ℝ
+⊢ -19854239115751084800 - s ^ 2 * 150525739066484658240 - s ^ 4 * 543957762904013477088 -
+                                              s ^ 6 * 1246668233845912218624 -
+                                            s ^ 8 * 2033892295931977025952 -
+                                          s ^ 10 * 2513222412294403405952 -
+                                        s ^ 12 * 2443297398640090314304 -
+                                      s ^ 14 * 1916232141303967144576 -
+                                    s ^ 16 * 1233352693869409552128 -
+                                  s ^ 18 * 659211154761666933248 -
+                                s ^ 20 * 294924678320893988864 -
+                              s ^ 22 * 110989185443687202816 -
+                            s ^ 24 * 35216804217188614144 -
+                          s ^ 26 * 9421255500461228032 -
+                        s ^ 28 * 2119923460342628352 -
+                      s ^ 30 * 399236706796863488 -
+                    s ^ 32 * 62426479840133120 -
+                  s ^ 34 * 8009135288352768 -
+                s ^ 36 * 828746294099968 -
+              s ^ 38 * 67449002131456 -
+            s ^ 40 * 4156374908928 -
+          s ^ 42 * 182259286016 -
+        s ^ 44 * 5066719232 -
+      s ^ 46 * 67108864 =
+    9711305774957203200 + s ^ 2 * 76215346101292426560 + s ^ 4 * 285005841310059234912 + s ^ 6 * 675698549487368524800 +
+                                            s ^ 8 * 1140003662072185200672 +
+                                          s ^ 10 * 1456308438321157867136 +
+                                        s ^ 12 * 1463238928290212297024 +
+                                      s ^ 14 * 1185712247527552224384 +
+                                    s ^ 16 * 788295537274289031936 +
+                                  s ^ 18 * 435087667340897602048 +
+                                s ^ 20 * 200952815389823791104 +
+                              s ^ 22 * 78050203212277579776 +
+                            s ^ 24 * 25552386057240117248 +
+                          s ^ 26 * 7051037048147263488 +
+                        s ^ 28 * 1636051765106196480 +
+                      s ^ 30 * 317617035287363584 +
+                    s ^ 32 * 51179339483381760 +
+                  s ^ 34 * 6764106853515264 +
+                s ^ 36 * 720743031111680 +
+              s ^ 38 * 60379553071104 +
+            s ^ 40 * 3828162232320 +
+          s ^ 42 * 172629164032 +
+        s ^ 44 * 4932501504 +
+      s ^ 46 * 67108864
+scratch/C75Mutant.lean:120:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:120:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:120:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:120:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:120:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:120:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+scratch/C75Mutant.lean:129:466: error: unsolved goals
+s : ℝ
+⊢ 7391388517717276800 + s ^ 2 * 56685283064486694240 + s ^ 4 * 207240929083500754128 + s ^ 6 * 480591736925132988928 +
+                                            s ^ 8 * 793474030980312054256 +
+                                          s ^ 10 * 992382743191762660800 +
+                                        s ^ 12 * 976634098671530774368 +
+                                      s ^ 14 * 775486104416051492544 +
+                                    s ^ 16 * 505412060158345181824 +
+                                  s ^ 18 * 273574706129534522112 +
+                                s ^ 20 * 123969373545586874368 +
+                              s ^ 22 * 47259847181330452480 +
+                            s ^ 24 * 15192297570466119680 +
+                          s ^ 26 * 4118073137289273344 +
+                        s ^ 28 * 938993806368432128 +
+                      s ^ 30 * 179213435521187840 +
+                    s ^ 32 * 28401454830878720 +
+                  s ^ 34 * 3693310535467008 +
+                s ^ 36 * 387372331302912 +
+              s ^ 38 * 31957138800640 +
+            s ^ 40 * 1996134285312 +
+          s ^ 42 * 88722112512 +
+        s ^ 44 * 2499805184 +
+      s ^ 46 * 33554432 =
+    5543544830848264800 + s ^ 2 * 42975942026416010640 + s ^ 4 * 158858080003388312208 + s ^ 6 * 372539590616588344848 +
+                                            s ^ 8 * 622118642577183849648 +
+                                          s ^ 10 * 787125971041048309344 +
+                                        s ^ 12 * 783789807718695522208 +
+                                      s ^ 14 * 629825670331982468672 +
+                                    s ^ 16 * 415474160802492771200 +
+                                  s ^ 18 * 227665506528164344576 +
+                                s ^ 20 * 104454330538340538368 +
+                              s ^ 22 * 40323646222772023296 +
+                            s ^ 24 * 13128273428947230720 +
+                          s ^ 26 * 3604560889481871360 +
+                        s ^ 28 * 832623416806088704 +
+                      s ^ 30 * 161002674034786304 +
+                    s ^ 32 * 25853781494824960 +
+                  s ^ 34 * 3406901235613696 +
+                s ^ 36 * 362131573440512 +
+              s ^ 38 * 30278043566080 +
+            s ^ 40 * 1916874522624 +
+          s ^ 42 * 86356525056 +
+        s ^ 44 * 2466250752 +
+      s ^ 46 * 33554432
+scratch/C75Mutant.lean:130:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:130:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:130:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:130:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:130:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:130:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:140:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:140:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:140:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:140:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:140:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:150:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:150:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:150:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:150:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:150:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:150:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:150:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:161:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:161:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:161:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:161:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:161:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:161:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:171:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:171:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:171:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:171:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:171:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:181:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:181:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:181:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:181:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:181:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:181:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:192:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:192:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:192:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:192:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:192:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:192:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:202:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:202:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:202:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:202:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:202:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:202:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:202:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:213:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:213:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:213:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:213:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:213:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:213:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:213:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:224:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:224:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:224:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:224:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:224:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:224:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:234:15: warning: This simp argument is unused:
+  r
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:234:18: warning: This simp argument is unused:
+  pK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:234:22: warning: This simp argument is unused:
+  dpK
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, pa, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:234:27: warning: This simp argument is unused:
+  pa
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pb, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:234:31: warning: This simp argument is unused:
+  pb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pc, pd, eA, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:234:43: warning: This simp argument is unused:
+  eA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eB, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:234:47: warning: This simp argument is unused:
+  eB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, WA, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:234:51: warning: This simp argument is unused:
+  WA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WB, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:234:55: warning: This simp argument is unused:
+  WB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, tauA, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:234:59: warning: This simp argument is unused:
+  tauA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+scratch/C75Mutant.lean:234:65: warning: This simp argument is unused:
+  tauB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [r, pK, dpK, pa, pb, pc, pd, eA, eB, WA, WB, tauA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+exit 1
