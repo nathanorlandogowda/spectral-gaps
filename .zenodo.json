@@ -1,0 +1,37 @@
+{
+ "title": "Maximum spectral gaps of graphs: the conjectured values of s_{1,j}, s_{i,0} and s_{0,j} are not attained",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "Gowda, Nathan Orlando",
+   "affiliation": "Universitas Padjadjaran",
+   "orcid": "0009-0008-6953-8905"
+  }
+ ],
+ "license": "CC-BY-4.0",
+ "access_right": "open",
+ "description": "<p>Brooks, Linz and Lu (Linear Algebra Appl. 730 (2026) 297-312) conjectured the values s_{1,j} = (j+2)/(2j+3), s_{i,0} = (i+1)/(2i+1) and s_{0,j} = ((2j+5)+sqrt(4j^2+16j+17))/(4(j+2)) for the limits s_{i,j} = lim max (lambda_{i+1} - lambda_{n-j})/n. We show all three are strict lower bounds for every admissible parameter (s_{1,j}: all j &ge; 1; s_{i,0}: all i &ge; 2; s_{0,j}: all j &ge; 1), using one explicit five-class family of weighted looped graphs and its complement. The same family shows that the Nordhaus-Gaddum quantity alpha_{2,j+2} of Agarwal et al. (arXiv:2607.15941) exceeds (j+2)/(2j+3). Certified lower bounds for sixteen parameters, conjectured exact values for s_{1,1} = s_{2,0} (a sextic root, 0.6107681352...) and s_{0,1} (a cubic root, 1.0926142273...). The algebraic core (38 theorems: quotient determinants, all sign conditions for every j, root existence and the gap inequalities) is checked in Lean 4 with Mathlib. Includes the paper (PDF and LaTeX), Lean files, Python code, certificates and an audit script.</p><p>Computations and drafting were assisted by an AI system; all results were checked as described in the note.</p>",
+ "keywords": [
+  "spectral graph theory",
+  "eigenvalue gaps",
+  "graph limits",
+  "Nordhaus-Gaddum",
+  "weighted graphs",
+  "Lean 4"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.1016/j.laa.2025.10.024",
+   "relation": "references",
+   "resource_type": "publication-article",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "arXiv:2607.15941",
+   "relation": "references",
+   "resource_type": "publication-preprint",
+   "scheme": "arxiv"
+  }
+ ]
+}
