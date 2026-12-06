@@ -1,11 +1,11 @@
-# A complementation duality for maximum spectral gaps of graphs (v1.1)
+# A complementation duality for maximum spectral gaps of graphs (v1.2)
 
 **Brooks, Linz and Lu, *Maximum spectral gaps of graphs*, Linear Algebra Appl. 730 (2026) 297–312,
 doi:[10.1016/j.laa.2025.10.024](https://doi.org/10.1016/j.laa.2025.10.024), defined s_{i,j} and made three conjectures.
 We prove a duality s_{i,j} = s_{j+1,i−1} and show that all three conjectured values are strict lower bounds.**
 
 Author: Nathan Orlando Gowda (Universitas Padjadjaran). Zenodo (all versions): [doi:10.5281/zenodo.24868755](https://doi.org/10.5281/zenodo.24868755); v1.0: doi:10.5281/zenodo.24868756.
-Paper: [paper/gowda_spectral_gaps.pdf](paper/gowda_spectral_gaps.pdf). **v1.1** adds the duality theorem, the relaxation remark and `lean/C75Dual.lean`; the v1.0 results are unchanged.
+Paper: [paper/gowda_spectral_gaps.pdf](paper/gowda_spectral_gaps.pdf). **v1.2** fixes the table caption and adds exact isolating intervals for Prop. 12 (v1.1 added the duality theorem, the relaxation remark and `lean/C75Dual.lean`; the v1.0 results are unchanged).
 
 ## Results
 

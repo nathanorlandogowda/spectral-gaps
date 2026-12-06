@@ -347,8 +347,11 @@ $\lambda_+=\frac{h+2+\sqrt{h^2+4h}}2$. Lemma~\ref{lem:lower} with $(i,j)=(0,1)$ 
 s_{0,1}\ \ge\ V(h)=\frac{\lambda_++1}{W}=\frac{h\bigl(h+4+\sqrt{h^2+4h}\bigr)}{2(h+1)^2},
 \]
 and by continuity for every real $h>0$. A direct computation gives $V'(h)=0\iff h^3-21h+16=0$ (for $h>0$, after
-rationalizing), and at the largest root $h^*=4.13940995\ldots$ the value $V(h^*)$ is the root $\rho$ of
-$432x^3-540x^2+45x+32$ (minimal polynomial computed exactly). Since $\rho>\frac{12}{11}>\frac{7+\sqrt{37}}{12}=1.0902\ldots$,
+rationalizing), and the largest root $h^*=4.13940995\ldots$ of $h^3-21h+16$ lies in the isolating interval
+$(\frac{16123}{3895},\frac{1544}{373})$. The value $V(h^*)$ is the root $\rho$ of $432x^3-540x^2+45x+32$: this
+cubic is the minimal polynomial of $V(h^*)$ over $\mathbb Q$, computed exactly by elimination in SymPy (script
+\texttt{s01exact.py}, repeated in \texttt{audit.py}); its largest root lies in the isolating interval
+$(\frac{85107}{77893},\frac{68272}{62485})$. Since $\rho>\frac{12}{11}>\frac{7+\sqrt{37}}{12}=1.0902\ldots$,
 this also improves the bound $12/11$ implied by \cite{AAL}.
 \end{proof}
 Propositions~\ref{prop:s0j} and~\ref{prop:s01} prove Theorem~\ref{thm:main}(b). All our local searches for $s_{0,1}$
@@ -386,7 +389,9 @@ $s_{2,2}=s_{3,1}=\alpha_{3,4}$ & $0.4467$ & $0.4552923$ & search & $0.4565$\\
 \bottomrule
 \end{tabular}
 \caption{Certified lower bounds (rounded down). ``Search'': certified graph found by local search; ``$G_j$'': the family
-of Section~\ref{sec:family} with numerically optimal weights. Upper bounds are rounded up. Previous bounds: \cite[Tables~1 and~4]{AAL} (for $s_{0,j}$ the bounds $\frac{4j+8}{4j+7}$ implied by \cite[Prop.~5 and
+of Section~\ref{sec:family} with numerically optimal weights. Upper bounds are rounded up. Lower bounds are certified values for integer-rounded weights ($n\approx10^7$), so they may
+lie slightly below the optimum of the graph; e.g.\ for $G_1$ the certified $0.6107661$ is below the optimum
+$0.61076813\ldots$ of Section~\ref{sec:numerics}. Previous bounds: \cite[Tables~1 and~4]{AAL} (for $s_{0,j}$ the bounds $\frac{4j+8}{4j+7}$ implied by \cite[Prop.~5 and
 Lemma~15]{AAL}; for $j\ge3$ these are the best known and are not improved here). Upper bounds: \cite[Theorems~1
 and~2]{BLL}. By
 Theorem~\ref{thm:dual}(c) each $\alpha$ in the first column also equals $-\beta$ of the dual pair, e.g.\

@@ -75,6 +75,9 @@ rho = max(mp.polyroots([432, -540, 45, 32]))
 check("rho = 1.09261422732522747...", mp.nstr(rho, 18) == "1.09261422732522747", mp.nstr(rho, 20))
 check("rho > 12/11 > (7+sqrt37)/12", rho > mp.mpf(12)/11 > (7+mp.sqrt(37))/12)
 check("(7+sqrt37)/12 = conj3(1)", sp.simplify(conj3(1) - (7+sp.sqrt(37))/12) == 0)
+check("isolating intervals: h* in (16123/3895,1544/373) and rho in (85107/77893,68272/62485)",
+      F(16123,3895) < F(str(sp.N(hs, 30))) < F(1544,373) and F(85107,77893) < F(str(mp.nstr(rho,30))) < F(68272,62485)
+      and sp.Poly(h**3-21*h+16).eval(sp.Rational(16123,3895))*sp.Poly(h**3-21*h+16).eval(sp.Rational(1544,373)) < 0)
 check("h* = 4.13940995...", mp.nstr(mp.mpf(str(sp.N(hs, 30))), 9) == "4.13940996")
 
 # --- Section 5: certified table ----------------------------------------------------------------------------
