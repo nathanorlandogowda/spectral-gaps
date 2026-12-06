@@ -1,0 +1,9 @@
+'C75Dual.dbl_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C75Dual.dbl_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C75Dual.dbl_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C75Dual.pm_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C75Dual.dbl_rowsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m45.348s
+user	0m0.015s
+sys	0m0.031s
